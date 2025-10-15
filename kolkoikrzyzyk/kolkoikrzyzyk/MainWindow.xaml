@@ -1,0 +1,66 @@
+﻿<Window x:Class="kolkoikrzyzyk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:kolkoikrzyzyk"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Image x:Name="wtoku" Source="/buuu_maly.png" Grid.ColumnSpan="2"  VerticalAlignment="Bottom" Stretch="None" Visibility="Visible"/>
+        <Image x:Name="wygranie" Source="/wiktoriusz_maly.png" Grid.ColumnSpan="2"  VerticalAlignment="Bottom" Stretch="None" Visibility="Hidden"/>
+
+        <GroupBox Header="Wyniki" Grid.ColumnSpan="2" Height="110" Grid.Row="1" HorizontalAlignment="Center" Width="140">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Label Content="X:" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" FontWeight="Bold"/>
+                <Label x:Name="wynikx" Content="0" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Margin="0,0,10,0"/>
+
+                <Label Content="O:" Grid.Row="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" FontWeight="Bold"/>
+                <Label x:Name="wyniko" Content="0" Grid.Row="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Margin="0,0,10,0"/>
+
+            </Grid>
+        </GroupBox>
+
+        <StackPanel Grid.Row="2" Grid.ColumnSpan="2" VerticalAlignment="Top">
+            <Button Content="Nowa gra" Margin="5" Background="White" Width="150" Height="40" Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Top" Click="Nowa"/>
+            <Button Content="Zasady gry" Background="White"  Width="150" Height="40" Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Bottom" Click="Zasady"/>
+        </StackPanel>
+
+
+        <Button x:Name="p1" Content="" Margin="5" Background="White" Grid.Column="2" Click="pole1" FontWeight="Bold"/>
+        <Button x:Name="p2" Content="" Margin="5" Background="White" Grid.Column="3" Click="pole2" FontWeight="Bold"/>
+        <Button x:Name="p3" Content="" Margin="5" Background="White" Grid.Column="4" Click="pole3" FontWeight="Bold"/>
+
+        <Button x:Name="p4" Content="" Margin="5" Background="White" Grid.Column="2" Grid.Row="1" FontWeight="Bold" Click="pole4"/>
+        <Button x:Name="p5" Content="" Margin="5" Background="White" Grid.Column="3" Grid.Row="1" FontWeight="Bold" Click="pole5"/>
+        <Button x:Name="p6" Content="" Margin="5" Background="White" Grid.Column="4" Grid.Row="1" FontWeight="Bold" Click="pole6"/>
+
+        <Button x:Name="p7" Content="" Margin="5" Background="White" Grid.Column="2" Grid.Row="2" FontWeight="Bold" Click="pole7"/>
+        <Button x:Name="p8" Content="" Margin="5" Background="White" Grid.Column="3" Grid.Row="2" FontWeight="Bold" Click="pole8"/>
+        <Button x:Name="p9" Content="" Margin="5" Background="White" Grid.Column="4" Grid.Row="2"  FontWeight="Bold" Click="pole9"/>
+
+
+    </Grid>
+</Window>
